@@ -20,16 +20,21 @@ const MainContainer = ({ children }: PropsWithChildren) => {
   const [isResumeOpen, setIsResumeOpen] = useState<boolean>(false);
 
   useEffect(() => {
+    setSplitText();
+    let timer: ReturnType<typeof setTimeout>;
     const resizeHandler = () => {
-      setSplitText();
-      setIsDesktopView(window.innerWidth > 1024);
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        setSplitText();
+        setIsDesktopView(window.innerWidth > 1024);
+      }, 150);
     };
-    resizeHandler();
     window.addEventListener("resize", resizeHandler);
     return () => {
+      clearTimeout(timer);
       window.removeEventListener("resize", resizeHandler);
     };
-  }, [isDesktopView]);
+  }, []);
 
   return (
     <div className="container-main">

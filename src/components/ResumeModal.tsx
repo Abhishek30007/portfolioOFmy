@@ -113,6 +113,22 @@ const ResumeModal = ({ isOpen, onClose }: ResumeModalProps) => {
               <span>·</span>
               <a href={`mailto:${personalInfo.email}`}>{personalInfo.email}</a>
               <span>·</span>
+              <a
+                href={personalInfo.social.github}
+                target="_blank"
+                rel="noreferrer"
+              >
+                GitHub
+              </a>
+              <span>·</span>
+              <a
+                href={personalInfo.social.linkedin}
+                target="_blank"
+                rel="noreferrer"
+              >
+                LinkedIn
+              </a>
+              <span>·</span>
               <span>{personalInfo.location}</span>
             </div>
           </header>

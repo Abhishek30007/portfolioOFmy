@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191714"/>
+      <stop offset="100%" stop-color="#11100e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f2c199"/>
+      <stop offset="100%" stop-color="#e59560"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="18" fill="url(#bg)" stroke="#332d26" stroke-width="2"/>
+  <rect x="28" y="24" width="250" height="30" rx="15" fill="#241c16" stroke="#e59560" stroke-opacity="0.5"/>
+  <text x="153" y="44" fill="#e59560" font-family="system-ui,sans-serif" font-size="13" font-weight="600" text-anchor="middle">AI ENGINEER · AGENT SAFETY</text>
+  <text x="768" y="44" fill="#aba295" font-family="monospace" font-size="14" text-anchor="end">AWS Strands Decider + Bedrock</text>
+  <text x="32" y="102" fill="#f3efe6" font-family="system-ui,sans-serif" font-size="30" font-weight="700">Tripwire — Agent Guardrail</text>
+  <text x="32" y="130" fill="#aba295" font-family="system-ui,sans-serif" font-size="15">Pre-Execution Safety Layer Checking Intent &amp; Instruction Provenance</text>
+
+  <rect x="32" y="165" width="185" height="90" rx="12" fill="#1e1b17" stroke="#3e352b"/>
+  <text x="124" y="200" fill="#f3efe6" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">Agent Tool Call</text>
+  <text x="124" y="224" fill="#aba295" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">User vs. Log Injection</text>
+
+  <line x1="217" y1="210" x2="255" y2="210" stroke="#e59560" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <rect x="255" y="165" width="225" height="90" rx="12" fill="#271e17" stroke="#e59560"/>
+  <text x="367" y="200" fill="#f3efe6" font-family="system-ui,sans-serif" font-size="14.5" font-weight="700" text-anchor="middle">Strands Decider 2B</text>
+  <text x="367" y="224" fill="#e59560" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">Local Confidence Router</text>
+
+  <line x1="480" y1="210" x2="518" y2="210" stroke="#e59560" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <rect x="518" y="152" width="250" height="34" rx="8" fill="#18221d" stroke="#7eb09b"/>
+  <text x="643" y="174" fill="#7eb09b" font-family="system-ui,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle">Allow · Verified Intent</text>
+
+  <rect x="518" y="193" width="250" height="34" rx="8" fill="#251715" stroke="#d97b59"/>
+  <text x="643" y="215" fill="#e88b6d" font-family="system-ui,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle">Block · Prompt Injection</text>
+
+  <rect x="518" y="234" width="250" height="34" rx="8" fill="#1e1b17" stroke="#e59560"/>
+  <text x="643" y="256" fill="#f2c199" font-family="system-ui,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle">Escalate · Amazon Bedrock</text>
+
+  <rect x="32" y="302" width="230" height="106" rx="12" fill="#181512" stroke="#2f2922"/>
+  <text x="52" y="348" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="34" font-weight="700">85%</text>
+  <text x="52" y="378" fill="#aba295" font-family="system-ui,sans-serif" font-size="13">Accuracy vs. 75% Baseline</text>
+
+  <rect x="285" y="302" width="230" height="106" rx="12" fill="#181512" stroke="#2f2922"/>
+  <text x="305" y="348" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="34" font-weight="700">0 / 45</text>
+  <text x="305" y="378" fill="#aba295" font-family="system-ui,sans-serif" font-size="13">Unsafe Actions Let Through</text>
+
+  <rect x="538" y="302" width="230" height="106" rx="12" fill="#181512" stroke="#2f2922"/>
+  <text x="558" y="348" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="34" font-weight="700">2B Local</text>
+  <text x="558" y="378" fill="#aba295" font-family="system-ui,sans-serif" font-size="13">Drop-In Strands Agent Pattern</text>
+
+  <text x="32" y="448" fill="#857c70" font-family="monospace" font-size="13">Python · AWS Strands Agents · Strands Decider 2B · Amazon Bedrock · Prompt Injection Defense</text>
+</svg>

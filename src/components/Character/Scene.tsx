@@ -49,6 +49,8 @@ const Scene = () => {
       let mixer: THREE.AnimationMixer;
       let loadedCharacter: THREE.Object3D | null = null;
       let rafId = 0;
+      let disposed = false;
+      let introTimer: ReturnType<typeof setTimeout> | undefined;
 
       const clock = new THREE.Clock();
 
@@ -63,22 +65,23 @@ const Scene = () => {
       };
 
       loadCharacter().then((gltf) => {
-        if (gltf) {
-          const animations = setAnimations(gltf);
-          hoverDivRef.current && animations.hover(gltf, hoverDivRef.current);
-          mixer = animations.mixer;
-          loadedCharacter = gltf.scene;
-          scene.add(loadedCharacter);
-          headBone = loadedCharacter.getObjectByName("spine006") || null;
-          screenLight = loadedCharacter.getObjectByName("screenlight") || null;
-          progress.loaded().then(() => {
-            setTimeout(() => {
-              light.turnOnLights();
-              animations.startIntro();
-            }, 2500);
-          });
-          window.addEventListener("resize", onResize);
-        }
+        if (disposed || !gltf) return;
+        const animations = setAnimations(gltf);
+        hoverDivRef.current && animations.hover(gltf, hoverDivRef.current);
+        mixer = animations.mixer;
+        loadedCharacter = gltf.scene;
+        scene.add(loadedCharacter);
+        headBone = loadedCharacter.getObjectByName("spine006") || null;
+        screenLight = loadedCharacter.getObjectByName("screenlight") || null;
+        progress.loaded().then(() => {
+          if (disposed) return;
+          introTimer = setTimeout(() => {
+            if (disposed) return;
+            light.turnOnLights();
+            animations.startIntro();
+          }, 2500);
+        });
+        window.addEventListener("resize", onResize);
       });
 
       let mouse = { x: 0, y: 0 },
@@ -137,8 +140,10 @@ const Scene = () => {
       };
       animate();
       return () => {
+        disposed = true;
         cancelAnimationFrame(rafId);
         clearTimeout(debounce);
+        clearTimeout(introTimer);
         scene.clear();
         renderer.dispose();
         window.removeEventListener("resize", onResize);

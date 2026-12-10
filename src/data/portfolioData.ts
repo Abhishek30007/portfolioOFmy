@@ -281,9 +281,9 @@ export const roleProfiles: Record<RoleKey, RoleProfile> = {
 export const whatIDoCards = [
   {
     title: "FULL STACK",
-    subtitle: "Full Stack Developer · Web, Real-Time & Scalable APIs",
+    subtitle: "Full Stack Developer · Web, APIs & Real-Time",
     description:
-      "Architecting production React.js, Next.js & TypeScript frontends with Node.js, Express & FastAPI backends. Engineered JWT/RBAC auth safeguarding 1,000+ users, 25+ Playwright E2E suites (85%+ coverage), WebSocket/WebRTC real-time apps, and BullMQ async queues (99.9% reliability, 25% lower API latency).",
+      "Building scalable React, Next.js, TypeScript & Node.js/FastAPI apps with RBAC/JWT auth (1,000+ users), Playwright E2E suites (85%+ coverage), WebSockets/WebRTC & BullMQ (99.9% reliability).",
     tags: [
       "TypeScript",
       "React.js",
@@ -305,9 +305,9 @@ export const whatIDoCards = [
   },
   {
     title: "AI ENGINEER",
-    subtitle: "AI Engineer · Multi-Agent Systems, Hybrid RAG & LLMs",
+    subtitle: "AI Engineer · Multi-Agent, Hybrid RAG & LLMs",
     description:
-      "Building low-latency Generative AI & multi-agent voice/chat systems using LangGraph, LangChain, Gemini & Groq LLMs, Hybrid Dense/BM25 RAG (RRF), Qdrant, and RAGAS evaluation—delivering sub-600ms voice turn-around latency, 0.885 context precision, and 95% autonomous tool-calling accuracy.",
+      "Engineering sub-600ms LiveKit WebRTC + LangGraph voice agents (95% tool accuracy) and Hybrid Dense/BM25 RAG over 100K+ passages with Qdrant, Gemini, Groq & RAGAS (0.885 precision).",
     tags: [
       "Python",
       "LangGraph",

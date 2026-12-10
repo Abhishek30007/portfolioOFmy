@@ -45,12 +45,12 @@ function createTechBadgeTexture(
   ctx.stroke();
 
   // Inner subtle glow
-  ctx.fillStyle = "rgba(194, 164, 255, 0.10)";
+  ctx.fillStyle = "rgba(229, 149, 96, 0.10)";
   ctx.beginPath();
   ctx.arc(256, 256, 175, 0, Math.PI * 2);
   ctx.fill();
 
-  ctx.fillStyle = "#ffffff";
+  ctx.fillStyle = "#f3efe6";
   ctx.font = "bold 56px system-ui, -apple-system, sans-serif";
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
@@ -66,14 +66,14 @@ function createTechBadgeTexture(
 }
 
 const aiAndCloudBadges = [
-  { label: "Python", sub: "AI / Backend", bg: "#141022", accent: "#c2a4ff" },
-  { label: "FastAPI", sub: "Async APIs", bg: "#0f1c1b", accent: "#5eead4" },
-  { label: "LangGraph", sub: "Multi-Agent", bg: "#1a1026", accent: "#d8b4fe" },
-  { label: "Gemini AI", sub: "LLM / Voice", bg: "#121629", accent: "#93c5fd" },
-  { label: "Qdrant", sub: "Vector DB", bg: "#1e1020", accent: "#f472b6" },
-  { label: "Redis", sub: "Cache / BullMQ", bg: "#211015", accent: "#fca5a5" },
-  { label: "Postgres", sub: "pgvector", bg: "#101826", accent: "#7dd3fc" },
-  { label: "Docker", sub: "GCP / AWS", bg: "#0f1924", accent: "#60a5fa" },
+  { label: "Python", sub: "AI / Backend", bg: "#171512", accent: "#e59560" },
+  { label: "FastAPI", sub: "Async APIs", bg: "#131917", accent: "#7eb09b" },
+  { label: "LangGraph", sub: "Multi-Agent", bg: "#1a1613", accent: "#f2c199" },
+  { label: "Gemini AI", sub: "LLM / Voice", bg: "#14171a", accent: "#8fb3c9" },
+  { label: "Qdrant", sub: "Vector DB", bg: "#1c1513", accent: "#d97b59" },
+  { label: "Redis", sub: "Cache / BullMQ", bg: "#1b1412", accent: "#e88b6d" },
+  { label: "Postgres", sub: "pgvector", bg: "#14181a", accent: "#85b2bf" },
+  { label: "Docker", sub: "GCP / AWS", bg: "#151715", accent: "#9dc09d" },
 ];
 
 const textures = [
@@ -255,7 +255,7 @@ const TechStack = () => {
           environmentRotation={[0, 4, 2]}
         />
         <EffectComposer enableNormalPass={false}>
-          <N8AO color="#0f002c" aoRadius={2} intensity={1.15} />
+          <N8AO color="#1a120d" aoRadius={2} intensity={1.15} />
         </EffectComposer>
       </Canvas>
     </div>

@@ -65,7 +65,7 @@ const Contact = () => {
           </div>
           <div className="contact-box">
             <h2>
-              Full Stack Developer &amp; AI Engineer <br />{" "}
+              Crafted &amp; Engineered by <br />{" "}
               <span>{personalInfo.fullName}</span>
             </h2>
             <h5>

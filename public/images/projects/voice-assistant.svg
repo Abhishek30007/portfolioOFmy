@@ -1,59 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#120c18"/>
-      <stop offset="100%" stop-color="#0b080c"/>
+      <stop offset="0%" stop-color="#191714"/>
+      <stop offset="100%" stop-color="#11100e"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#c2a4ff"/>
-      <stop offset="100%" stop-color="#7f40ff"/>
+      <stop offset="0%" stop-color="#f2c199"/>
+      <stop offset="100%" stop-color="#e59560"/>
     </linearGradient>
   </defs>
-  <rect width="800" height="480" rx="18" fill="url(#bg)" stroke="#2e223d" stroke-width="2"/>
-  <rect x="28" y="24" width="175" height="30" rx="15" fill="#231636" stroke="#c2a4ff" stroke-opacity="0.45"/>
-  <text x="115" y="44" fill="#c2a4ff" font-family="system-ui,sans-serif" font-size="13" font-weight="600" text-anchor="middle">AI ENGINEER · VOICE AI</text>
-  <text x="680" y="44" fill="#9f96ad" font-family="monospace" font-size="14" text-anchor="end">LiveKit WebRTC + LangGraph</text>
-  <text x="32" y="102" fill="#f3eff8" font-family="system-ui,sans-serif" font-size="30" font-weight="700">Multi-Agent Voice Assistant</text>
-  <text x="32" y="130" fill="#a89cb8" font-family="system-ui,sans-serif" font-size="15">Real-time STT → LangGraph Router → OAuth 2.0 Tool Calling → TTS</text>
+  <rect width="800" height="480" rx="18" fill="url(#bg)" stroke="#332d26" stroke-width="2"/>
+  <rect x="28" y="24" width="175" height="30" rx="15" fill="#241c16" stroke="#e59560" stroke-opacity="0.5"/>
+  <text x="115" y="44" fill="#e59560" font-family="system-ui,sans-serif" font-size="13" font-weight="600" text-anchor="middle">AI ENGINEER · VOICE AI</text>
+  <text x="768" y="44" fill="#aba295" font-family="monospace" font-size="14" text-anchor="end">LiveKit WebRTC + LangGraph</text>
+  <text x="32" y="102" fill="#f3efe6" font-family="system-ui,sans-serif" font-size="30" font-weight="700">Multi-Agent Voice Assistant</text>
+  <text x="32" y="130" fill="#aba295" font-family="system-ui,sans-serif" font-size="15">Real-time STT → LangGraph Router → OAuth 2.0 Tool Calling → TTS</text>
 
-  <!-- Architecture Flow -->
-  <rect x="32" y="165" width="155" height="90" rx="12" fill="#181122" stroke="#473366"/>
-  <text x="110" y="202" fill="#c2a4ff" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">LiveKit WebRTC</text>
-  <text x="110" y="224" fill="#a89cb8" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">Barge-in &amp; Audio</text>
+  <rect x="32" y="165" width="155" height="90" rx="12" fill="#1e1b17" stroke="#3e352b"/>
+  <text x="110" y="202" fill="#e59560" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">LiveKit WebRTC</text>
+  <text x="110" y="224" fill="#aba295" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">Barge-in &amp; Audio</text>
 
-  <line x1="187" y1="210" x2="227" y2="210" stroke="#c2a4ff" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="187" y1="210" x2="227" y2="210" stroke="#e59560" stroke-width="2" stroke-dasharray="4 4"/>
 
-  <rect x="227" y="165" width="175" height="90" rx="12" fill="#201531" stroke="#c2a4ff"/>
-  <text x="314" y="202" fill="#ffffff" font-family="system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">LangGraph Router</text>
-  <text x="314" y="224" fill="#c2a4ff" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">Gemini LLM Orchestrator</text>
+  <rect x="227" y="165" width="175" height="90" rx="12" fill="#271e17" stroke="#e59560"/>
+  <text x="314" y="202" fill="#f3efe6" font-family="system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">LangGraph Router</text>
+  <text x="314" y="224" fill="#e59560" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">Gemini LLM Orchestrator</text>
 
-  <line x1="402" y1="210" x2="442" y2="210" stroke="#c2a4ff" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="402" y1="210" x2="442" y2="210" stroke="#e59560" stroke-width="2" stroke-dasharray="4 4"/>
 
-  <rect x="442" y="155" width="155" height="48" rx="10" fill="#181122" stroke="#473366"/>
-  <text x="520" y="184" fill="#eae5ec" font-family="system-ui,sans-serif" font-size="13" font-weight="600" text-anchor="middle">Calendar Sub-Agent</text>
+  <rect x="442" y="155" width="155" height="48" rx="10" fill="#1e1b17" stroke="#3e352b"/>
+  <text x="520" y="184" fill="#f3efe6" font-family="system-ui,sans-serif" font-size="13" font-weight="600" text-anchor="middle">Calendar Sub-Agent</text>
 
-  <rect x="442" y="216" width="155" height="48" rx="10" fill="#181122" stroke="#473366"/>
-  <text x="520" y="245" fill="#eae5ec" font-family="system-ui,sans-serif" font-size="13" font-weight="600" text-anchor="middle">Gmail Sub-Agent</text>
+  <rect x="442" y="216" width="155" height="48" rx="10" fill="#1e1b17" stroke="#3e352b"/>
+  <text x="520" y="245" fill="#f3efe6" font-family="system-ui,sans-serif" font-size="13" font-weight="600" text-anchor="middle">Gmail Sub-Agent</text>
 
-  <line x1="597" y1="210" x2="628" y2="210" stroke="#c2a4ff" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="597" y1="210" x2="628" y2="210" stroke="#e59560" stroke-width="2" stroke-dasharray="4 4"/>
 
-  <rect x="628" y="165" width="140" height="90" rx="12" fill="#181122" stroke="#473366"/>
-  <text x="698" y="198" fill="#c2a4ff" font-family="system-ui,sans-serif" font-size="13" font-weight="600" text-anchor="middle">Hybrid Memory</text>
-  <text x="698" y="220" fill="#a89cb8" font-family="system-ui,sans-serif" font-size="11.5" text-anchor="middle">Qdrant + Postgres</text>
-  <text x="698" y="238" fill="#a89cb8" font-family="system-ui,sans-serif" font-size="11.5" text-anchor="middle">+ Redis Cache</text>
+  <rect x="628" y="165" width="140" height="90" rx="12" fill="#1e1b17" stroke="#3e352b"/>
+  <text x="698" y="198" fill="#7eb09b" font-family="system-ui,sans-serif" font-size="13" font-weight="600" text-anchor="middle">Hybrid Memory</text>
+  <text x="698" y="220" fill="#aba295" font-family="system-ui,sans-serif" font-size="11.5" text-anchor="middle">Qdrant + Postgres</text>
+  <text x="698" y="238" fill="#aba295" font-family="system-ui,sans-serif" font-size="11.5" text-anchor="middle">+ Redis Cache</text>
 
-  <!-- Metrics Strip -->
-  <rect x="32" y="302" width="230" height="106" rx="12" fill="#150f1e" stroke="#312445"/>
+  <rect x="32" y="302" width="230" height="106" rx="12" fill="#181512" stroke="#2f2922"/>
   <text x="52" y="348" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="34" font-weight="700">&lt; 600ms</text>
-  <text x="52" y="378" fill="#a89cb8" font-family="system-ui,sans-serif" font-size="13">End-to-End Turn-Around Latency</text>
+  <text x="52" y="378" fill="#aba295" font-family="system-ui,sans-serif" font-size="13">End-to-End Turn-Around Latency</text>
 
-  <rect x="285" y="302" width="230" height="106" rx="12" fill="#150f1e" stroke="#312445"/>
+  <rect x="285" y="302" width="230" height="106" rx="12" fill="#181512" stroke="#2f2922"/>
   <text x="305" y="348" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="34" font-weight="700">95%</text>
-  <text x="305" y="378" fill="#a89cb8" font-family="system-ui,sans-serif" font-size="13">Autonomous OAuth Tool Accuracy</text>
+  <text x="305" y="378" fill="#aba295" font-family="system-ui,sans-serif" font-size="13">Autonomous OAuth Tool Accuracy</text>
 
-  <rect x="538" y="302" width="230" height="106" rx="12" fill="#150f1e" stroke="#312445"/>
+  <rect x="538" y="302" width="230" height="106" rx="12" fill="#181512" stroke="#2f2922"/>
   <text x="558" y="348" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="34" font-weight="700">99.9%</text>
-  <text x="558" y="378" fill="#a89cb8" font-family="system-ui,sans-serif" font-size="13">GCP Docker Container Reliability</text>
+  <text x="558" y="378" fill="#aba295" font-family="system-ui,sans-serif" font-size="13">GCP Docker Container Reliability</text>
 
-  <text x="32" y="448" fill="#7d728f" font-family="monospace" font-size="13">Python · FastAPI · LangGraph · Gemini API · LiveKit · Qdrant · PostgreSQL · Redis · GCP · Docker</text>
+  <text x="32" y="448" fill="#857c70" font-family="monospace" font-size="13">Python · FastAPI · LangGraph · Gemini API · LiveKit · Qdrant · PostgreSQL · Redis · GCP · Docker</text>
 </svg>

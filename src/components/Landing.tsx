@@ -16,7 +16,7 @@ const Landing = ({ children }: PropsWithChildren) => {
             </h1>
           </div>
           <div className="landing-info">
-            <h3>A Dual-Role</h3>
+            <h3>I work as a</h3>
             <h2 className="landing-info-h2">
               <div className="landing-h2-1">
                 {roleProfiles.fullstack.headlineTop}

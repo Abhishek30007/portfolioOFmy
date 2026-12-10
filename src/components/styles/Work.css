@@ -5,6 +5,9 @@
 }
 .work-section h2 > span {
   color: var(--accentColor);
+  font-family: "Instrument Serif", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
 }
 .work-section {
   transition: 0s;
@@ -33,7 +36,7 @@
   flex-direction: column;
   width: 600px;
   box-sizing: border-box;
-  border-right: 1px solid #363636;
+  border-right: 1px solid #2b2722;
   flex-shrink: 0;
   gap: 50px;
   justify-content: start;
@@ -46,7 +49,7 @@
   content: "";
   width: calc(50000vw);
   height: 1px;
-  background-color: #363636;
+  background-color: #2b2722;
   position: absolute;
   left: 50%;
   top: 0;

@@ -6,12 +6,13 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          I’m Abhishek Kumar, a B.Tech CSE undergraduate at BIT Mesra (2023–2027)
-          building production software as a Full Stack Developer and AI Engineer.
-          From React, Next.js, TypeScript, Node.js, and FastAPI systems to
-          sub-600ms LangGraph Voice Agents and Hybrid RAG pipelines, I ship
-          scalable, tested, high-impact products—backed by 1,000+ DSA problems
-          (LeetCode Knight 1967, Top 5%).
+          Hey, I’m Abhishek — a Computer Science undergrad at BIT Mesra
+          (2023–2027) who loves turning ideas into fast web products and
+          practical AI systems. At FocusFlow, I shipped React, TypeScript &amp;
+          Node.js features, JWT auth for 1,000+ users, and 25+ Playwright E2E
+          suites. On the AI side, I build sub-600ms LangGraph voice agents and
+          Hybrid RAG search with Qdrant &amp; Gemini — alongside 1,000+ DSA
+          problems.
         </p>
         <div className="about-ats-metrics">
           <div className="about-metric-pill">

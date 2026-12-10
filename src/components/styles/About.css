@@ -43,8 +43,8 @@
   gap: 2px;
   padding: 8px 14px;
   border-radius: 10px;
-  background: rgba(194, 164, 255, 0.08);
-  border: 1px solid rgba(194, 164, 255, 0.25);
+  background: rgba(229, 149, 96, 0.08);
+  border: 1px solid rgba(229, 149, 96, 0.28);
 }
 
 .about-metric-pill span {
@@ -52,13 +52,13 @@
   text-transform: uppercase;
   letter-spacing: 1.4px;
   color: var(--accentColor);
-  opacity: 0.85;
+  opacity: 0.9;
 }
 
 .about-metric-pill strong {
   font-size: 13px;
   font-weight: 500;
-  color: #eae5ec;
+  color: #f3efe6;
 }
 
 @media only screen and (min-width: 600px) {

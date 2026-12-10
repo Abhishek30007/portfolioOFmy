@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#120c18"/>
+      <stop offset="100%" stop-color="#0b080c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c2a4ff"/>
+      <stop offset="100%" stop-color="#7f40ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="18" fill="url(#bg)" stroke="#2e223d" stroke-width="2"/>
+  <rect x="28" y="24" width="245" height="30" rx="15" fill="#231636" stroke="#c2a4ff" stroke-opacity="0.45"/>
+  <text x="150" y="44" fill="#c2a4ff" font-family="system-ui,sans-serif" font-size="13" font-weight="600" text-anchor="middle">FULL STACK · REAL-TIME CANVAS</text>
+  <text x="768" y="44" fill="#9f96ad" font-family="monospace" font-size="14" text-anchor="end">HTML5 Canvas + WebSockets</text>
+  <text x="32" y="102" fill="#f3eff8" font-family="system-ui,sans-serif" font-size="30" font-weight="700">WhiteBoard Studio</text>
+  <text x="32" y="130" fill="#a89cb8" font-family="system-ui,sans-serif" font-size="15">Multi-User Collaborative Visual Canvas with 60fps Bi-Directional Sync</text>
+
+  <!-- Canvas Mockup -->
+  <rect x="32" y="158" width="736" height="145" rx="12" fill="#140e1c" stroke="#3b2b54"/>
+  <path d="M 85 245 Q 165 180 245 235 T 395 215" fill="none" stroke="#c2a4ff" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="445" y="185" width="110" height="72" rx="8" fill="none" stroke="#8b5cf6" stroke-width="2.5"/>
+  <circle cx="660" cy="222" r="36" fill="none" stroke="#e9d5ff" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <circle cx="245" cy="235" r="5" fill="#c2a4ff"/>
+  <text x="255" y="255" fill="#c2a4ff" font-family="monospace" font-size="11">User_01 Cursor</text>
+  <circle cx="555" cy="220" r="5" fill="#38bdf8"/>
+  <text x="565" y="240" fill="#38bdf8" font-family="monospace" font-size="11">User_02 Cursor</text>
+
+  <rect x="32" y="324" width="230" height="84" rx="12" fill="#150f1e" stroke="#312445"/>
+  <text x="52" y="362" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="28" font-weight="700">60 FPS</text>
+  <text x="52" y="390" fill="#a89cb8" font-family="system-ui,sans-serif" font-size="13">Smooth HTML5 Canvas Rendering</text>
+
+  <rect x="285" y="324" width="230" height="84" rx="12" fill="#150f1e" stroke="#312445"/>
+  <text x="305" y="362" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="28" font-weight="700">Undo / Redo</text>
+  <text x="305" y="390" fill="#a89cb8" font-family="system-ui,sans-serif" font-size="13">Full History Stacks &amp; Shapes</text>
+
+  <rect x="538" y="324" width="230" height="84" rx="12" fill="#150f1e" stroke="#312445"/>
+  <text x="558" y="362" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="28" font-weight="700">WebSockets</text>
+  <text x="558" y="390" fill="#a89cb8" font-family="system-ui,sans-serif" font-size="13">Low-Jitter State Broadcast</text>
+
+  <text x="32" y="448" fill="#7d728f" font-family="monospace" font-size="13">React.js · TypeScript · HTML5 Canvas API · WebSockets · Context API · Tailwind CSS</text>
+</svg>

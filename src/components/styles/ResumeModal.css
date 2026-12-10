@@ -1,0 +1,291 @@
+.resume-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  background: rgba(8, 6, 12, 0.85);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.resume-modal-panel {
+  width: min(960px, 100%);
+  max-height: 90vh;
+  background: #130f1a;
+  border: 1px solid rgba(194, 164, 255, 0.35);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.7);
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.resume-modal-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 20px;
+  background: #1a1424;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  flex-wrap: wrap;
+}
+
+.resume-role-tabs {
+  display: flex;
+  gap: 8px;
+}
+
+.resume-role-tab {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(194, 164, 255, 0.3);
+  background: transparent;
+  color: #cfc6dc;
+  font-family: "Geist", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.resume-role-tab.active,
+.resume-role-tab:hover {
+  background: var(--accentColor);
+  color: #0b080c;
+  border-color: var(--accentColor);
+}
+
+.resume-modal-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.resume-print-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(194, 164, 255, 0.4);
+  background: rgba(194, 164, 255, 0.12);
+  color: #eae5ec;
+  font-family: "Geist", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.resume-print-btn:hover {
+  background: rgba(194, 164, 255, 0.25);
+}
+
+.resume-close-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: transparent;
+  color: #eae5ec;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.resume-close-btn:hover {
+  border-color: var(--accentColor);
+  color: var(--accentColor);
+}
+
+.resume-sheet {
+  padding: 26px 30px;
+  overflow-y: auto;
+  color: #eae5ec;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.resume-sheet-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.resume-sheet-header > div:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.resume-sheet-header h2 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 0.5px;
+}
+
+.resume-role-badge {
+  margin: 0;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(194, 164, 255, 0.15);
+  border: 1px solid rgba(194, 164, 255, 0.4);
+  color: var(--accentColor);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.resume-contact-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 13px;
+  color: #b7adc6;
+}
+
+.resume-block {
+  margin-top: 18px;
+}
+
+.resume-block h3 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--accentColor);
+  border-bottom: 1px solid rgba(194, 164, 255, 0.2);
+  padding-bottom: 4px;
+}
+
+.resume-summary {
+  margin: 0 0 10px;
+  color: #ddd6e8;
+}
+
+.resume-keyword-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.resume-keyword-pill {
+  font-size: 11.5px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #e6dff0;
+}
+
+.resume-row-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.resume-right {
+  text-align: right;
+}
+
+.resume-muted {
+  color: #a79cb8;
+  font-size: 13px;
+}
+
+.resume-skills-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.resume-skill-group {
+  font-size: 13.5px;
+  color: #d6cee3;
+}
+
+.resume-entry {
+  margin-bottom: 12px;
+}
+
+.resume-entry ul,
+.resume-block > ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  color: #d5cde2;
+}
+
+.resume-entry li,
+.resume-block > ul li {
+  margin-bottom: 4px;
+}
+
+.resume-project-tag {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(194, 164, 255, 0.14);
+  color: var(--accentColor);
+}
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  .resume-modal-backdrop,
+  .resume-modal-panel,
+  .resume-sheet,
+  .resume-sheet * {
+    visibility: visible !important;
+  }
+  .resume-modal-backdrop {
+    position: static !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+  }
+  .resume-modal-panel {
+    max-height: none !important;
+    width: 100% !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+  }
+  .resume-modal-toolbar {
+    display: none !important;
+  }
+  .resume-sheet {
+    color: #111111 !important;
+    padding: 0 !important;
+  }
+  .resume-block h3,
+  .resume-role-badge,
+  .resume-project-tag {
+    color: #111111 !important;
+    border-color: #cccccc !important;
+    background: #f5f5f5 !important;
+  }
+  .resume-summary,
+  .resume-skill-group,
+  .resume-entry ul,
+  .resume-block > ul,
+  .resume-muted,
+  .resume-contact-line,
+  .resume-keyword-pill {
+    color: #222222 !important;
+  }
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#120c18"/>
+      <stop offset="100%" stop-color="#0b080c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c2a4ff"/>
+      <stop offset="100%" stop-color="#7f40ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="18" fill="url(#bg)" stroke="#2e223d" stroke-width="2"/>
+  <rect x="28" y="24" width="245" height="30" rx="15" fill="#231636" stroke="#c2a4ff" stroke-opacity="0.45"/>
+  <text x="150" y="44" fill="#c2a4ff" font-family="system-ui,sans-serif" font-size="13" font-weight="600" text-anchor="middle">FULL STACK + AI · AUTOMATION</text>
+  <text x="768" y="44" fill="#9f96ad" font-family="monospace" font-size="14" text-anchor="end">BullMQ + Redis + Gemini API</text>
+  <text x="32" y="102" fill="#f3eff8" font-family="system-ui,sans-serif" font-size="30" font-weight="700">CelebrateMate</text>
+  <text x="32" y="130" fill="#a89cb8" font-family="system-ui,sans-serif" font-size="15">Async Event Scheduling Pipeline &amp; Multilingual Gemini Generation</text>
+
+  <rect x="32" y="168" width="230" height="98" rx="12" fill="#181122" stroke="#473366"/>
+  <text x="147" y="205" fill="#c2a4ff" font-family="system-ui,sans-serif" font-size="15" font-weight="700" text-anchor="middle">Gemini Multilingual</text>
+  <text x="147" y="232" fill="#a89cb8" font-family="system-ui,sans-serif" font-size="12.5" text-anchor="middle">5+ Languages + Image Gen</text>
+
+  <rect x="285" y="168" width="230" height="98" rx="12" fill="#201531" stroke="#c2a4ff"/>
+  <text x="400" y="205" fill="#ffffff" font-family="system-ui,sans-serif" font-size="15" font-weight="700" text-anchor="middle">Redis Cache Layer</text>
+  <text x="400" y="232" fill="#c2a4ff" font-family="system-ui,sans-serif" font-size="12.5" text-anchor="middle">-30% External API Latency</text>
+
+  <rect x="538" y="168" width="230" height="98" rx="12" fill="#181122" stroke="#473366"/>
+  <text x="653" y="205" fill="#c2a4ff" font-family="system-ui,sans-serif" font-size="15" font-weight="700" text-anchor="middle">BullMQ Workers</text>
+  <text x="653" y="232" fill="#a89cb8" font-family="system-ui,sans-serif" font-size="12.5" text-anchor="middle">Exponential Backoff Retries</text>
+
+  <rect x="32" y="302" width="230" height="106" rx="12" fill="#150f1e" stroke="#312445"/>
+  <text x="52" y="348" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="34" font-weight="700">500+</text>
+  <text x="52" y="378" fill="#a89cb8" font-family="system-ui,sans-serif" font-size="13">Scheduled Events Automated</text>
+
+  <rect x="285" y="302" width="230" height="106" rx="12" fill="#150f1e" stroke="#312445"/>
+  <text x="305" y="348" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="34" font-weight="700">-30%</text>
+  <text x="305" y="378" fill="#a89cb8" font-family="system-ui,sans-serif" font-size="13">API Latency via Redis Cache</text>
+
+  <rect x="538" y="302" width="230" height="106" rx="12" fill="#150f1e" stroke="#312445"/>
+  <text x="558" y="348" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="34" font-weight="700">99.9%</text>
+  <text x="558" y="378" fill="#a89cb8" font-family="system-ui,sans-serif" font-size="13">Async Delivery Reliability</text>
+
+  <text x="32" y="448" fill="#7d728f" font-family="monospace" font-size="13">React.js · Node.js · MongoDB · Google Gemini API · Redis · BullMQ · JWT</text>
+</svg>
